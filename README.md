@@ -27,6 +27,13 @@ cd student-management
 python main.py
 ```
 
+## Team Workflow
+
+1. Sync `main` using `git pull origin main`.
+2. Create a dedicated feature branch (e.g., `feature-course`).
+3. Rebase onto the latest `origin/main` before opening a Pull Request.
+4. Review changes, complete the checklist, and merge into `main`.
+
 ## Author
 
 - **Name:** Nirudi Sai Karthikeya
