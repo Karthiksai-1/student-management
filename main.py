@@ -25,6 +25,14 @@ def main() -> None:
     for course in course_manager.list_courses():
         print(f"  - {course}")
 
+    # Demonstrate student lookup and email update feature
+    print("\nStudent Lookup (ID: S101):")
+    found = student_manager.find_student_by_id("S101")
+    if found:
+        print(f"  Found: {found}")
+    student_manager.update_student_email("S102", "aarav.sharma@university.edu")
+    print(f"  Updated S102: {student_manager.find_student_by_id('S102')}")
+
 
 if __name__ == "__main__":
     main()

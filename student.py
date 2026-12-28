@@ -26,3 +26,18 @@ class StudentManager:
 
     def list_students(self) -> list[Student]:
         return list(self.students)
+
+    def find_student_by_id(self, student_id: str) -> Student | None:
+        """Search and return a student matching the given ID."""
+        for student in self.students:
+            if student.student_id == student_id:
+                return student
+        return None
+
+    def update_student_email(self, student_id: str, new_email: str) -> bool:
+        """Update a student's email address by ID."""
+        student = self.find_student_by_id(student_id)
+        if student is None:
+            return False
+        student.email = new_email
+        return True
