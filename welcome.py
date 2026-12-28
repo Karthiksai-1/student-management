@@ -2,7 +2,7 @@
 
 
 def get_welcome_message() -> str:
-    return "Welcome to the Student Management Application!"
+    return "Welcome to the Official Student Management System (Main Branch)!"
 
 
 if __name__ == "__main__":
