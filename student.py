@@ -26,3 +26,7 @@ class StudentManager:
 
     def list_students(self) -> list[Student]:
         return list(self.students)
+
+    def clear_all_students(self) -> None:
+        """Experimental method that will be reverted."""
+        self.students.clear()
